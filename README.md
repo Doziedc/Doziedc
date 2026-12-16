@@ -7,3 +7,4 @@ I build responsive, accessible interfaces with React, Next.js, TypeScript, and T
 
 **Find me:**
 [Portfolio](https://akujobidaniel.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/akujobi-daniel-45a561241)
+[Email](danielakujobi190@gmail.com) 
